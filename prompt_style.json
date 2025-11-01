@@ -1,0 +1,9 @@
+{
+   
+    "Plan_Convert_Instruction": "Converter_Instructions.txt",
+    "Plan_Create_Instruction": "Planner_Instructions.txt",
+    "Tasl_Complete_Report" : "Complication_agent.txt",
+    "Task_ForseMajor_Report": "ForceMajor_agent.txt",
+    "Prompt_Complication_Report": "Summary_agent.txt"
+
+}
