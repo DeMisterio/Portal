@@ -233,14 +233,16 @@ if receiver.set_a_plan() == True:
     }
     ai = AI()
     ai_report = ai.ai_process('deep', instruction, json.dumps(final_rep_info, ensure_ascii=False))
-    print(ai_report)
     HumanLangReport, JSONreport = split_text(ai_report)
-    with open((os.path.join(receiver.plan_dir), "Final_Report_JSON.json"), "w") as file:
+    JSONreport = JSONreport.lstrip("/").lstrip()
+    print(HumanLangReport)
+    with open(os.path.join(receiver.plan_dir, "Final_Report_JSON.json"), "w") as file:
         file.write(JSONreport)
-    with open((os.path.join(receiver.plan_dir), "Final_Report.json"), "w") as file:
+
+    with open(os.path.join(receiver.plan_dir, "Final_Report.txt"), "w") as file:
         file.write(HumanLangReport)
     print(f"🧾 JSON Report saved as: {os.path.join(receiver.plan_dir, 'Final_Report_JSON.json')}")
-    print(f"📜 Human Report saved as: {os.path.join(receiver.plan_dir, 'Final_Report.json')}")
+    print(f"📜 Human Report saved as: {os.path.join(receiver.plan_dir, 'Final_Report.txt')}")
     print(f"* You can access those files for further implementation.")
 else:
     quit()

@@ -29,10 +29,6 @@ class ssh_config():
         self.password = os.getenv("PASSWD")
         self.host = os.getenv("HOST")
         self.exhost = os.getenv("EXHOST")
-        # self.username = "denilarsanov"
-        # self.password = "raspdenir"
-        # self.host = "192.168.1.175"
-        # self.exhost = "192.168.1.176"
     def set_connection(self, IP):
         self.client = paramiko.SSHClient()
         self.client.set_missing_host_key_policy(paramiko.AutoAddPolicy())

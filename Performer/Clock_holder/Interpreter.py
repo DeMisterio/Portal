@@ -149,47 +149,6 @@ class Plan():
         parsed.setdefault("aim_of_changes", None)
         return parsed
     def TaskRunner(self):
-        # print("* Checking the connecion...")
-        # if ssh_config.Check_INTERNET_CONNECTION() == False:
-        #     print("no internet connection found.")
-        #     return
-        # if ssh_tool.check_ssh_connection(IP="init") != True:
-        #     time.sleep(1)
-        #     print('Connection corrupted, trying to reconnect...')
-        #     if ssh_config.set_connection(IP="extra") == False:
-        #         print("Connection fell 👽 Trying to reconnect 🎼")
-        #         ssh_config.client.close()
-        #         delay_time = time.time()
-        #         start = time.time()  # запоминаем момент старта
-        #         Host = "init"
-        #         while time.time() - start < 10:
-        #             try:
-        #                 ssh_config.set_connection(IP=Host)
-        #             except:
-        #                 pass
-        #             time.sleep(2)
-        #             if ssh_config.set_connection(IP=Host) == False:
-        #                 pass
-        #             else:
-        #                 break
-        #             if Host == 'init':
-        #                 Host = "extr"
-        #             else:
-        #                 Host == "init"
-        #     else:
-        #         ssh_config.set_connection(IP="extra")
-        #         Host = "extra"
-        # else:
-        #     print("🛰️ Connection estabilished!")
-        #     Host = "init"
-        # channel = ssh_config.client.invoke_shell()
-        # channel.settimeout(0.0)
-        # def reader():
-        #     while True:
-        #         if channel.recv_ready():
-        #             data = channel.recv(4096).decode("utf-8", errors="ignore")
-        #             print(data, end="")
-        #         time.sleep(0.05)
         ai_helper = AI()
         
         def implementer():
